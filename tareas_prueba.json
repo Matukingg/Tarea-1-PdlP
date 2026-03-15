@@ -1,0 +1,141 @@
+[
+  {
+    "id": "T1",
+    "span": 5,
+    "category": "planning",
+    "deadline": 4
+  },
+  {
+    "id": "T2",
+    "span": 3,
+    "category": "survey",
+    "dependence": "T1",
+    "deadline": 6
+  },
+  {
+    "id": "T3",
+    "span": 4,
+    "category": "permits",
+    "dependence": "T1",
+    "deadline": 7
+  },
+  {
+    "id": "T4",
+    "span": 6,
+    "category": "excavation",
+    "dependence": "T2",
+    "deadline": 10
+  },
+  {
+    "id": "T5",
+    "span": 8,
+    "category": "foundation",
+    "dependence": "T4",
+    "deadline": 14
+  },
+  {
+    "id": "T6",
+    "span": 7,
+    "category": "masonry",
+    "dependence": "T5",
+    "deadline": 18
+  },
+  {
+    "id": "T7",
+    "span": 5,
+    "category": "steelwork",
+    "dependence": "T5",
+    "deadline": 17
+  },
+  {
+    "id": "T8",
+    "span": 4,
+    "category": "plumbing",
+    "dependence": "T6",
+    "deadline": 20
+  },
+  {
+    "id": "T9",
+    "span": 4,
+    "category": "electrical",
+    "dependence": "T6",
+    "deadline": 20
+  },
+  {
+    "id": "T10",
+    "span": 6,
+    "category": "roofing",
+    "dependence": "T7",
+    "deadline": 21
+  },
+  {
+    "id": "T11",
+    "span": 3,
+    "category": "insulation",
+    "dependence": "T10",
+    "deadline": 23
+  },
+  {
+    "id": "T12",
+    "span": 5,
+    "category": "windows",
+    "dependence": "T10",
+    "deadline": 24
+  },
+  {
+    "id": "T13",
+    "span": 6,
+    "category": "drywall",
+    "dependence": "T8",
+    "deadline": 25
+  },
+  {
+    "id": "T14",
+    "span": 5,
+    "category": "paint",
+    "dependence": "T13",
+    "deadline": 28
+  },
+  {
+    "id": "T15",
+    "span": 4,
+    "category": "flooring",
+    "dependence": "T13",
+    "deadline": 27
+  },
+  {
+    "id": "T16",
+    "span": 3,
+    "category": "lighting",
+    "dependence": "T9",
+    "deadline": 26
+  },
+  {
+    "id": "T17",
+    "span": 2,
+    "category": "fixtures",
+    "dependence": "T8",
+    "deadline": 26
+  },
+  {
+    "id": "T18",
+    "span": 4,
+    "category": "landscaping",
+    "dependence": "T12",
+    "deadline": 30
+  },
+  {
+    "id": "T19",
+    "span": 3,
+    "category": "inspection",
+    "dependence": "T14",
+    "deadline": 31
+  },
+  {
+    "id": "T20",
+    "span": 2,
+    "category": "handover",
+    "dependence": "T19",
+    "deadline": 33
+  }
+]
